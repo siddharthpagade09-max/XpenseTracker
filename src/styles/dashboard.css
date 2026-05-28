@@ -1,0 +1,223 @@
+/* ═══════════════════════════
+   METRIC SUMMARY CARDS
+   ═══════════════════════════ */
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 1.25rem;
+}
+
+.mcard {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--r16);
+  padding: 1.1rem 1.25rem;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.mcard:hover {
+  border-color: var(--border2);
+  transform: translateY(-2px);
+}
+
+.mcard::after {
+  content: '';
+  position: absolute;
+  top: -24px;
+  right: -24px;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: .03;
+  pointer-events: none;
+}
+
+.mc-label {
+  font-size: .7rem;
+  color: var(--text3);
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.mc-val {
+  font-family: var(--ff-mono);
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: var(--text);
+  line-height: 1;
+}
+
+.mc-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  margin-top: 7px;
+  font-size: .7rem;
+  font-weight: 500;
+  padding: 3px 8px;
+  border-radius: var(--r999);
+}
+
+/* Badge variants */
+.b-up {
+  background: var(--danger-bg);
+  color: var(--danger);
+}
+
+.b-dn {
+  background: var(--success-bg);
+  color: var(--success);
+}
+
+.b-neu {
+  background: var(--bg4);
+  color: var(--text2);
+}
+
+/* ═══════════════════════════
+   CATEGORY SPLIT PROGRESS BARS
+   ═══════════════════════════ */
+.catcard {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--r16);
+  padding: 1.1rem 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.brow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.brow:last-child {
+  margin-bottom: 0;
+}
+
+.blabel {
+  font-size: .78rem;
+  color: var(--text2);
+  width: 90px;
+  flex-shrink: 0;
+  font-weight: 500;
+}
+
+.btrack {
+  flex: 1;
+  background: var(--bg4);
+  border-radius: 4px;
+  height: 6px;
+  overflow: hidden;
+}
+
+.bfill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.6s cubic-bezier(.34, 1.2, .64, 1);
+}
+
+.bval {
+  font-family: var(--ff-mono);
+  font-size: .72rem;
+  color: var(--text2);
+  width: 68px;
+  text-align: right;
+  flex-shrink: 0;
+  font-weight: 500;
+}
+
+/* ═══════════════════════════
+   EMPTY STATES
+   ═══════════════════════════ */
+.empty {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: var(--text3);
+}
+
+.empty-icon {
+  font-size: 2.5rem;
+  opacity: .3;
+  margin-bottom: .75rem;
+}
+
+/* ═══════════════════════════
+   COMPARE TAB CARDS
+   ═══════════════════════════ */
+.cmp-top {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 1.25rem;
+}
+
+.cmp-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--r16);
+  padding: 1.3rem 1.4rem;
+  transition: border-color 0.2s ease;
+}
+
+.cmp-card.hl {
+  border-color: rgba(212, 245, 78, 0.25);
+  box-shadow: 0 4px 20px rgba(212, 245, 78, 0.02);
+}
+
+.cmp-month {
+  font-size: .7rem;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--text3);
+  margin-bottom: 7px;
+  font-weight: 600;
+}
+
+.cmp-total {
+  font-family: var(--ff-mono);
+  font-size: 1.75rem;
+  font-weight: 500;
+  color: var(--text);
+  margin-bottom: 5px;
+}
+
+.cmp-diff {
+  font-size: .8rem;
+  font-weight: 500;
+}
+
+/* ── RESPONSIVE ── */
+@media(max-width: 768px) {
+  .metrics {
+    grid-template-columns: 1fr 1fr;
+  }
+  .metrics .mcard:last-child {
+    grid-column: 1 / -1;
+  }
+  .mc-val {
+    font-size: 1.3rem;
+  }
+  .cmp-top {
+    grid-template-columns: 1fr 1fr;
+  }
+  .cmp-total {
+    font-size: 1.35rem;
+  }
+}
+
+@media(max-width: 400px) {
+  .metrics {
+    grid-template-columns: 1fr 1fr;
+  }
+  .mc-val {
+    font-size: 1.15rem;
+  }
+}
