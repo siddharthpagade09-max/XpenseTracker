@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#0f0f12" />
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Xpense - A professional, mobile-friendly Expense Management Web Application featuring category tracking, dashboard trends, and comparison analytics." />
+    <meta name="keywords" content="expense manager, personal finance, budget tracker, portfolio, React, Vite, ChartJS, dark mode tracker" />
+    <meta name="author" content="Xpense Developer" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://github.com/developer/expense-management" />
+    <meta property="og:title" content="Xpense — Track Daily Expenses" />
+    <meta property="og:description" content="Log daily expenses, analyze monthly category breakdowns, and monitor spending trends." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=1200&h=630&q=80" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="Xpense — Track Daily Expenses" />
+    <meta property="twitter:description" content="Log daily expenses, analyze monthly category breakdowns, and monitor spending trends." />
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=1200&h=630&q=80" />
+    
+    <title>Xpense — Track Daily Expenses</title>
+    
+    <!-- Google Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    
+    <!-- Core layout pre-loader CSS -->
+    <style>
+      .seo-fallback-layout {
+        display: none;
+      }
+      @keyframes spin {
+        to { transform: rotate(360deg); }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <!-- ── NOSCRIPT FALLBACK FOR ACCESSBILITY & SEO ── -->
+      <noscript>
+        <div style="font-family: 'Outfit', sans-serif; background: #0f0f12; color: #eeedf0; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px; text-align: center;">
+          <h1 style="color: #d4f54e; font-family: 'Syne', sans-serif; font-size: 2.5rem; margin-bottom: 12px; letter-spacing: -0.03em;">Xpense</h1>
+          <p style="color: #9998a0; max-width: 440px; margin-bottom: 24px; line-height: 1.7; font-size: 0.95rem;">
+            Xpense is a premium, client-side expense tracker. It looks like JavaScript is disabled or not supported by your browser. Please enable JavaScript to access live analytics, dashboards, and add expenses.
+          </p>
+          <div style="background: rgba(240, 97, 74, 0.1); border: 1px solid #f0614a; padding: 12px 24px; border-radius: 12px; font-weight: 600; color: #f0614a; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em;">
+            JavaScript Required ⚠️
+          </div>
+        </div>
+      </noscript>
+
+      <!-- ── STATIC SEO STRUCTURAL MOCKUP ── -->
+      <div id="seo-preloader" style="font-family: 'Outfit', sans-serif; background: #0f0f12; color: #eeedf0; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px; text-align: center;">
+        <h1 style="color: #d4f54e; font-family: 'Syne', sans-serif; font-size: 2.8rem; margin-bottom: 16px; letter-spacing: -0.03em; font-weight: 800;">Xpense</h1>
+        <div style="width: 40px; height: 40px; border: 3px solid rgba(212,245,78,0.1); border-top-color: #d4f54e; border-radius: 50%; animation: spin 1s infinite linear; margin-bottom: 24px;"></div>
+        <p style="color: #9998a0; font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 500;">
+          Booting Client Dashboard...
+        </p>
+      </div>
+
+      <!-- ── SEO WEB STRUCTURE OUTLINE (Hidden from users, visible to crawlers) ── -->
+      <div class="seo-fallback-layout" aria-hidden="true">
+        <header>
+          <h2>Xpense Navigation Panel</h2>
+          <nav>
+            <ul>
+              <li><a href="#dashboard">Dashboard Summary</a></li>
+              <li><a href="#add">Add New Transaction</a></li>
+              <li><a href="#history">Historical Logs</a></li>
+              <li><a href="#compare">Month-on-Month Comparison</a></li>
+            </ul>
+          </nav>
+        </header>
+        <main>
+          <article>
+            <h2>Financial Overview</h2>
+            <p>Provides interactive graphs tracking daily and monthly category divisions including Food, Travel, Shopping, Bills, Health, Fun, Education, and other pocket money spending.</p>
+          </article>
+        </main>
+      </div>
+    </div>
+
+    <!-- React+Vite Mounting Point -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
